@@ -66,6 +66,9 @@
 | **[QLib](https://github.com/microsoft/qlib)** | Microsoft's AI-oriented quant platform | [microsoft/qlib](https://github.com/microsoft/qlib) | Yes |
 | **[TradingAgents](https://github.com/TauricResearch/TradingAgents)** | Multi-agent LLM trading framework | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | Yes |
 | **[FinMem](https://github.com/pipiku915/FinMem-LLM-StockTrading)** | LLM agent with layered memory for trading | [pipiku915/FinMem-LLM-StockTrading](https://github.com/pipiku915/FinMem-LLM-StockTrading) | Yes |
+| **[Tickr Agent](https://github.com/The-Swarm-Corporation/tickr-agent)** | Enterprise-ready swarms for stock analysis | [The-Swarm-Corporation/tickr-agent](https://github.com/The-Swarm-Corporation/tickr-agent) | Yes |
+| **[open-aladdin](https://github.com/The-Swarm-Corporation/open-aladdin)** | Open-source risk analysis & portfolio management (BlackRock Aladdin inspired) | [The-Swarm-Corporation/open-aladdin](https://github.com/The-Swarm-Corporation/open-aladdin) | Yes |
+| **[CryptoAgent](https://github.com/The-Swarm-Corporation/CryptoAgent)** | Real-time crypto data analysis with CoinGecko | [The-Swarm-Corporation/CryptoAgent](https://github.com/The-Swarm-Corporation/CryptoAgent) | Yes |
 
 ### AI4Finance Foundation Ecosystem
 
@@ -92,6 +95,18 @@ The [AI4Finance Foundation](https://ai4finance.org/projects) is a 501(c)(3) non-
 ```
 
 **Sources:** [AI4Finance Foundation](https://ai4finance.org/projects) | [Medium Deep Dive](https://ai4finance.medium.com/ai4finance-foundation-a-deep-dive-into-the-worlds-leading-open-source-community-for-financial-ai-835124117975)
+
+### The Swarm Corporation Ecosystem
+
+[The-Swarm-Corporation](https://github.com/The-Swarm-Corporation) provides enterprise-ready financial agent swarms:
+
+| Project | Key Features | Use Case |
+|---------|--------------|----------|
+| **Tickr Agent** | yfinance integration, loguru logging, Pydantic validation, multithreading, RSI/MA indicators | Stock analysis swarms |
+| **open-aladdin** | BlackRock Aladdin inspired, risk assessment, portfolio management | Institutional risk analysis |
+| **CryptoAgent** | CoinGecko API, OpenAI reports, real-time data, customizable reports | Crypto market analysis |
+
+**Source:** [awesome-financial-agents](https://github.com/The-Swarm-Corporation/awesome-financial-agents) | [Discord](https://discord.com/servers/agora-999382051935506503)
 
 ### General-Purpose Frameworks
 
@@ -490,6 +505,7 @@ Financial AI agents face unique security challenges:
 | [QLib Documentation](https://qlib.readthedocs.io/) | ReadTheDocs | Microsoft QLib |
 | [LangChain Finance Tutorial](https://ai.plainenglish.io/part-ii-unveiling-langchains-power-in-financial-data-analysis-3f94a712c9e2) | Medium | LangChain + Finance |
 | [Enterprise RAG System](https://dev.to/jamesli/build-an-enterprise-level-financial-data-analysis-assistant-multi-source-data-rag-system-practice-2c2h) | Dev.to | Financial RAG |
+| [Multi-Agent Financial System Tutorial](https://github.com/The-Swarm-Corporation/awesome-financial-agents) | GitHub | Swarms + Polygon + FRED data |
 
 ### Video Tutorials
 
